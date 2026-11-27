@@ -86,19 +86,7 @@ end
 function love.load() 
 	G:start_up()
 	--Steam integration
-	local os = love.system.getOS()
-	if os == 'OS X' or os == 'Windows' then 
-		local st = nil
-		--To control when steam communication happens, make sure to send updates to steam as little as possible
-		if os == 'OS X' then
-			local dir = love.filesystem.getSourceBaseDirectory()
-			local old_cpath = package.cpath
-			package.cpath = package.cpath .. ';' .. dir .. '/?.so'
-			st = require 'luasteam'
-			package.cpath = old_cpath
-		else
-			st = require 'luasteam'
-		end
+	--"just dont" - rainbowcoal
 
 		st.send_control = {
 			last_sent_time = -200,
