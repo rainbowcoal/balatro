@@ -87,18 +87,7 @@ function love.load()
 	G:start_up()
 	--Steam integration
 	--"just dont" - rainbowcoal
-
-		st.send_control = {
-			last_sent_time = -200,
-			last_sent_stage = -1,
-			force = false,
-		}
-		if not (st.init and st:init()) then
-			love.event.quit()
-		end
-		--Set up the render window and the stage for the splash screen, then enter the gameloop with :update
-		G.STEAM = st
-	else
+	--"yeah i fucked up the first commit"
 	end
 
 	--Set the mouse to invisible immediately, this visibility is handled in the G.CONTROLLER
